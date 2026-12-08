@@ -767,7 +767,6 @@ teams:
       - rbarker-dev
     members:
       - alex-kuzmin-hg
-      - JeffreyDallas
       - OlegMazurov
       - tomzhenghedera
   - name: hiero-protobufs-committers
@@ -1018,7 +1017,6 @@ teams:
     members:
       - hendrikebbers
       - Ivo-Yankov
-      - JeffreyDallas
   - name: homebrew-tools-maintainers
     maintainers:
       - andrewb1269
@@ -1091,7 +1089,6 @@ teams:
       - imalygin
       - Ivo-Yankov
       - jan-milenkov
-      - JeffreyDallas
       - jeromy-cannon
       - jnels124
       - leninmehedy
@@ -1146,7 +1143,6 @@ teams:
       - ddeskov-limechain
       - Fantomasa
       - Ivo-Yankov
-      - JeffreyDallas
   - name: solo-build-actions-maintainers
     maintainers:
       - jeromy-cannon
@@ -1166,7 +1162,6 @@ teams:
       - deshmukhpranali
       - Fantomasa
       - Ivo-Yankov
-      - JeffreyDallas
       - matteriben
       - olsentorfinn
   - name: solo-charts-committers
@@ -1185,7 +1180,6 @@ teams:
     members:
       - jan-milenkov
       - Ivo-Yankov
-      - JeffreyDallas
   - name: solo-containers-committers
     maintainers:
       - jan-milenkov
@@ -1202,7 +1196,6 @@ teams:
     members:
       - jan-milenkov
       - Ivo-Yankov
-      - JeffreyDallas
   - name: solo-docs-admins
     maintainers:
       - nathanklick
@@ -1226,7 +1219,6 @@ teams:
       - jeromy-cannon
       - nathanklick
       - Reccetech
-      - JeffreyDallas
       - SimiHunjan
     members: []
   - name: solo-internal-contributors
@@ -1242,7 +1234,6 @@ teams:
       - deshmukhpranali
       - Fantomasa
       - Ivo-Yankov
-      - JeffreyDallas
       - SimiHunjan
   - name: solo-maintainers
     maintainers:
