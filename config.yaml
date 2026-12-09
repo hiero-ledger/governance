@@ -291,6 +291,7 @@ teams:
       - Grigorov-Georgi
       - ruslanvelkov-beep
       - SimiHunjan
+      - ramkumar-sankar
   - name: hiero-consensus-node-maintainers
     maintainers:
       - Nana-EC
@@ -411,6 +412,7 @@ teams:
       - Ferparishuertas
     members:
       - SimiHunjan
+      - ramkumar-sankar
   - name: hiero-contracts-maintainers
     maintainers:
       - Ferparishuertas
@@ -544,6 +546,7 @@ teams:
     maintainers:
       - Ferparishuertas
     members:
+      - ramkumar-sankar
 
   - name: hiero-ethereum-execution-spec-tests-maintainers
     maintainers:
@@ -698,6 +701,7 @@ teams:
       - Nana-EC
     members:
       - SimiHunjan
+      - ramkumar-sankar
   - name: hiero-json-rpc-relay-maintainers
     maintainers:
       - Ferparishuertas
