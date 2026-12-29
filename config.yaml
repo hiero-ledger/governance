@@ -848,6 +848,7 @@ teams:
     members:
       - 0xivanov
       - agadzhalov
+      - ddeskov-limechain
       - mustafauzunn
   - name: hiero-sdk-js-committers
     maintainers:
