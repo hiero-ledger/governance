@@ -823,6 +823,7 @@ teams:
     members:
       - 0xivanov
       - agadzhalov
+      - ddeskov-limechain
       - Dosik13
       - gsstoykov
   - name: hiero-sdk-good-first-issue-support
